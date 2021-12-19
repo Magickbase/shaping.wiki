@@ -1,7 +1,7 @@
 2021-12-21
 
 Two problems about the accuracy of godwoken have been exposed: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/18
-1. qualitatively, godwoken needs progress to fetch token metadata, such as name, symbol, decimal, max supply
+1. qualitatively, godwoken needs progress to fetch token metadata, such as name, symbol, decimal, max supply: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/16
    - for a bridged token, the information should be submitted by its project team;
    - for a native token, the information should be specified in the smart contract.
 2. quantitatively, godwoken needs a strategy to update token distribution
