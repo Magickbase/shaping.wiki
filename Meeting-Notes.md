@@ -6,7 +6,7 @@ Two problems about the accuracy of godwoken have been exposed: https://github.co
    - for a native token, the information should be specified in the smart contract.
 2. quantitatively, godwoken needs a strategy to update token distribution
    - for a bridged token, the native RPC `gw_get_balance` works
-   - for a native token, the `abi` of its contract is required to call the `balanceOf` method when `{transfer} event` emits.
+   - for a native token, the `abi` of its contract is required to call the `balanceOf`-like method when `{transfer} event` emits.
 
 To achieve the goals above, a workflow of getting token metadata and source code of smart contracts is mandatory.
 
