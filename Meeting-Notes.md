@@ -8,7 +8,7 @@
 Two problems about the accuracy of godwoken have been exposed: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/18
 1. qualitatively, godwoken needs progress to fetch token metadata, such as name, symbol, decimal, max supply: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/16
    - for a bridged token, the information should be submitted by its project team;
-   - for a native token, most information should be specified in the smart contract.
+   - for a native token, necessary information should be specified in the smart contract.
 2. quantitatively, godwoken needs a strategy to update token distribution
    - for a bridged token, the native RPC `gw_get_balance` works
    - for a native token, the `abi` of its contract is required to call the `balanceOf`-like method when `{transfer} event` emits.
