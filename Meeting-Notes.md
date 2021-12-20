@@ -1,5 +1,6 @@
 2021-12-21
 
+## Accuracy of Data
 Two problems about the accuracy of godwoken have been exposed: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/18
 1. qualitatively, godwoken needs progress to fetch token metadata, such as name, symbol, decimal, max supply: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/16
    - for a bridged token, the information should be submitted by its project team;
@@ -11,3 +12,6 @@ Two problems about the accuracy of godwoken have been exposed: https://github.co
 To achieve the goals above, a workflow of getting token metadata and source code of smart contracts is mandatory.
 
 TODO: find out how etherscan handles it.
+
+## API Service
+API service of etherscan: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/14
