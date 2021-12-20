@@ -11,7 +11,7 @@ Two problems about the accuracy of godwoken have been exposed: https://github.co
 
 To achieve the goals above, a workflow of getting token metadata and source code of smart contracts is mandatory.
 
-How does etherscan verify contracts: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/16#issuecomment-997721368
+How does etherscan gether token metadata and contract source code: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/16#issuecomment-997721368
 
 ## API Service
 API service of etherscan: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/14
