@@ -19,3 +19,6 @@ The way etherscan gethering token metadata and contract source code: https://git
 
 ### API Service
 API service of etherscan: https://github.com/nervina-labs/ckb-wallet-and-explorer/issues/14
+
+### TODO
+Find out the timing to update bridged token, log system is preferrable.
