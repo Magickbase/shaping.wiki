@@ -21,3 +21,6 @@
   - https://rinkeby.etherscan.io/
   - https://explorer.nervos.org/aggron/
   - https://aggron.gwscan.com/
+
+### Deposit ETH
+In https://testnet.yokaiswap.com/bridge/deposit and deposit eth with CKB(at least 400CKB)
