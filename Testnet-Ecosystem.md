@@ -13,8 +13,10 @@
 2. Deposit
   - Go to https://testnet.yokaiswap.com/bridge/deposit and claim ckb and usdc
   - Go to https://testnet.forcebridge.com/bridge/Ethereum/Nervos and deposit eth
-3. Swap and add liquidity
-  - Go to https://testnet.yokaiswap.com/swap and https://testnet.yokaiswap.com/liquidity
+3. Swap, liquidity and transfer erc20
+  - Swap https://testnet.yokaiswap.com/swap
+  - Liquidity https://testnet.yokaiswap.com/liquidity
+  - Transfer https://testnet.yokaiswap.com/transfer
 4. Check transactions on 
   - https://rinkeby.etherscan.io/
   - https://explorer.nervos.org/aggron/
