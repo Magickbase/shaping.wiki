@@ -31,7 +31,7 @@ type script:
     # type script of deployed contract
     hash type: type
     code hash: type id 合约的 code hash
-    args: 一段基于部署合约时算出来的 hash
+    args: 来自上一版合约所在 cell 的 type script 的 args
 
 data: 新的合约源码
 ```
