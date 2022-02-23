@@ -10,13 +10,16 @@ args: 任意数据
 
 ## Type id 合约
 
-`type id` 合约是内置于 CKB 节点的系统级别的合约, 他的运行结果是在部署合约的时候保证新产生的合约所在的 `cell` 的 `type script` 会是独一无二的, 假设一个合约部署的时候依赖了 `type id` 合约, 那么这个合约 `cell` 的 `type script` 会是下面这个结构
+`type id` 合约是内置于 CKB 节点的系统级别的合约, 他的运行结果是在部署合约的时候保证新产生的合约所在的 `cell` 的 `type script` 会是独一无二的, 假设一个合约部署的时候依赖了 `type id` 合约, 那么这个合约 `cell` 会是下面这个结构
 
 ```yaml
-# type script of deployed contract
-hash type: type
-code hash: type id 合约的 code hash
-args: 一段基于部署合约时算出来的 hash
+type script:
+    # type script of deployed contract
+    hash type: type
+    code hash: type id 合约的 code hash
+    args: 一段基于部署合约时算出来的 hash
+
+data: 合约源码
 ```
 
 这个 `type script` 是独一无二的, 因为 `hash type` 和 `code hash` 指向 `type id` 合约, 是既定的. `args` 是部署合约的时候计算出来的, 不会存在冲突.
