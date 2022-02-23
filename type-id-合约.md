@@ -25,3 +25,13 @@ data: 合约源码
 这个 `type script` 是独一无二的, 因为 `hash type` 和 `code hash` 指向 `type id` 合约, 是既定的. `args` 是部署合约的时候计算出来的, 不会存在冲突.
 
 因为这个 `type script` 是独一无二的(虽然区别只有 `args`), 所以可以考虑以 `hash(type script)` 为索引来定位合约所在的 cell, 后续业务合约升级时, 只要新部署的合约继续带上这个同一个 `type script`(主要是那个 `args` 不变), 就可以认为是同一业务的合约, 所以上面这个 `type script` 的 `hash` 被是为合约的 `id`
+
+```yaml
+type script:
+    # type script of deployed contract
+    hash type: type
+    code hash: type id 合约的 code hash
+    args: 一段基于部署合约时算出来的 hash
+
+data: 新的合约源码
+```
