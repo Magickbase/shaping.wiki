@@ -11,3 +11,6 @@
 4. Lint
     1. Commit message https://github.com/marketplace/commit-lint
     2. CLA checker https://github.com/contributor-assistant/github-action
+
+5. Community badges
+    1. Discord [![Discord](https://img.shields.io/discord/956765352514183188?label=Discord&logo=discord&style=default&color=grey&labelColor=5865F2&logoColor=white)](https://discord.gg/N9nZ3JE2Gg) or [![Discord](https://img.shields.io/discord/956765352514183188?label=Discord&logo=discord&style=for-the-badge&color=grey&labelColor=5865F2&logoColor=white)](https://discord.gg/N9nZ3JE2Gg)
