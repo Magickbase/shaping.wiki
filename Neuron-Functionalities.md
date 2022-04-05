@@ -1,10 +1,5 @@
 # Neuron 完整功能说明流程文档
 
-Created: February 24, 2021 2:55 PM
-Last Edited Time: March 24, 2022 10:05 AM
-
-# Neuron 完整功能说明流程文档
-
 > 目前是 The release version： 2022.03.01 Neuron-v0.101.3
 > 
 
