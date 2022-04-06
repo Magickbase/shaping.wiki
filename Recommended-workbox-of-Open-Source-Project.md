@@ -2,7 +2,7 @@
     1. Code Coverage https://github.com/marketplace/codecov
 
 2. Deps
-    1. Synk https://github.com/marketplace/snyk
+    1. Snyk https://github.com/marketplace/snyk
     2. Renovate https://github.com/marketplace/renovate
 
 3. Docs
