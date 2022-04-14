@@ -212,6 +212,8 @@
     - 支持向 PW Lock 的 ACP 长地址转账；（[原始 PRD](https://github.com/nervosnetwork/neuron-internal/issues/1300)）
         
         普通转账、CKB ACP account 以及 udt ACP accout 均可向 PW Lock 长地址转账 CKB 或 UDT
+    
+    - 支持向短地址转账, 流程与 `Cheque Cell 支持` 闭环
         
 - Addresses: 地址衍生
     - 永久显示在钱包Tab中；
