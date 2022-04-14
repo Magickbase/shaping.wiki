@@ -213,7 +213,7 @@
         
         普通转账、CKB ACP account 以及 udt ACP accout 均可向 PW Lock 长地址转账 CKB 或 UDT
     
-    - 支持向短地址转账, 流程与 `Cheque Cell 支持` 闭环
+    - SUDT 资产账户支持向 secp256k1 短地址转账, 流程与 `Cheque Cell 支持` 闭环
         
 - Addresses: 地址衍生
     - 永久显示在钱包Tab中；
