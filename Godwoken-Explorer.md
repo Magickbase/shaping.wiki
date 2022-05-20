@@ -13,7 +13,7 @@ v0版本
 * staging: [api.staging.gwscan.com](http://api.staging.gwscan.com/)
 
 v1.1版本
-* 测试网:[api.v1-betanet.gwscan.com](http://api.v1-betanet.gwscan.com/)
+* 测试网: [api.v1-betanet.gwscan.com](http://api.v1-betanet.gwscan.com/)
 
 
 参考资料:
