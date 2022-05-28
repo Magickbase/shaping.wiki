@@ -1,4 +1,10 @@
-定位: 全节点钱包, 稳定, 安全, 满足所有已确认 RFC 协议, 保守开发, 在保证必要功能的情况下优化性能
+There are 3 guidelines to make Neuron better and more aggressive.
+
+Follow up RFC actively and push other applications in CKB Ecosystem to catch up with Neuron;
+Support DApp signing;
+Integrate with light client protocol to make Neuron lighter.
+
+---
 
 Repo: https://github.com/nervosnetwork/neuron
 
