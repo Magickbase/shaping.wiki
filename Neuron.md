@@ -1,8 +1,8 @@
 There are 3 guidelines to make Neuron better and more aggressive.
 
-Follow up RFC actively and push other applications in CKB Ecosystem to catch up with Neuron;
-Support DApp signing;
-Integrate with light client protocol to make Neuron lighter.
+- Follow up RFC actively and push other applications in CKB Ecosystem to catch up with Neuron;
+- Support DApp signing;
+- Integrate with light client protocol to make Neuron lighter.
 
 ---
 
