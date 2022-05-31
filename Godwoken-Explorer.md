@@ -15,6 +15,8 @@ v0版本
 v1.1版本
 * 测试网: [api.v1-betanet.gwscan.com](http://api.v1-betanet.gwscan.com/)
 
+Graphql Test Cases: https://mubu.com/doc/anmCxFrM8w
+
 
 参考资料:
 - godwoken: https://github.com/nervosnetwork/godwoken
