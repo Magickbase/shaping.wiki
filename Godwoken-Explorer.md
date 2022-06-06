@@ -21,3 +21,4 @@ Graphql Test Cases: https://mubu.com/doc/anmCxFrM8w
 参考资料:
 - godwoken: https://github.com/nervosnetwork/godwoken
 - godwoken-web3: https://github.com/nervosnetwork/godwoken-web3
+- godwoken-info: https://github.com/nervosnetwork/godwoken-info
