@@ -367,7 +367,7 @@ modules = ["Net", "Pool", "Miner", "Chain", "Stats", "Experiment","Indexer"]
 主网：[https://mainnet.ckb.dev/](https://mainnet.ckb.dev/)
 测试网：[https://testnet.ckb.dev/](https://testnet.ckb.dev/)
 
-归拢后的**全部测试用例**：[https://docs.google.com/spreadsheets/d/1J2ENPt3lkikBncv-NN_cSaquhsX_0xDSR1GiVhBBNho/)
+归拢后的**全部测试用例**：[Google Sheet](https://docs.google.com/spreadsheets/d/1J2ENPt3lkikBncv-NN_cSaquhsX_0xDSR1GiVhBBNho/)
 
 ~~测试用例（初始简单版，仅参考，不全）~~
 
