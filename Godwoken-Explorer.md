@@ -1,19 +1,22 @@
 访问链接:
 v0版本
-- 主网: https://gwscan.com
-- 测试网: https://aggron.gwscan.com
+- mainnet: https://gwscan.com
+- testnet: https://aggron.gwscan.com
 - develop 分支: https://godwoken-explorer-ui-development.vercel.app
 - feature 分支: 附在 PR 中
 
 API链接：
 
-v0版本
+v0 version
 * 主网: [api.gwscan.com](http://api.gwscan.com/)
 * 测试网: [api.aggron.gwscan.com](http://api.aggron.gwscan.com/)
 * staging: [api.staging.gwscan.com](http://api.staging.gwscan.com/)
 
-v1.1版本
-* 测试网: [api.v1-betanet.gwscan.com](http://api.v1-betanet.gwscan.com/)
+v1.1 version
+* Testnet prod url: https://v1.betanet.gwscan.com or https://v1.testnet.gwscan.com
+* Testnet prod API: https://api.v1.betanet.gwscan.com
+* Testnet staging url: https://v1.staging.gwscan.com
+* Testnet staging API: https://api.v1-betanet.gwscan.com
 
 Graphql Test Cases: https://mubu.com/doc/anmCxFrM8w
 
