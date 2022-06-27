@@ -1,27 +1,27 @@
-访问链接:
-v0版本
-- mainnet: https://gwscan.com
-- testnet: https://aggron.gwscan.com
-- develop 分支: https://godwoken-explorer-ui-development.vercel.app
-- feature 分支: 附在 PR 中
+### v0 UI
+- Mainnet: https://gwscan.com, https://v0.gwscan.com
+- Testnet: https://aggron.gwscan.com
 
-API链接：
+### v0 API
+- Mainnet: https://api.gwscan.com/api
+- Testnet: https://api.aggron.gwscan.com/api
 
-v0 version
-* 主网: [api.gwscan.com](http://api.gwscan.com/)
-* 测试网: [api.aggron.gwscan.com](http://api.aggron.gwscan.com/)
-* staging: [api.staging.gwscan.com](http://api.staging.gwscan.com/)
+### v1 UI
+- Mainnet: https://v1.gwscan.com
+- Testnet: https://v1.testnet.gwscan.com, https://v1.betanet.gwscan.com
 
-v1.1 version
-* Testnet prod url: https://v1.betanet.gwscan.com or https://v1.testnet.gwscan.com
-* Testnet prod API: https://api.v1.betanet.gwscan.com
-* Testnet staging url: https://v1.staging.gwscan.com
-* Testnet staging API: https://api.v1-betanet.gwscan.com
+### v1 API
+- Mainnet: https://api.v1.gwscan.com/api
+- Testnet: https://api.v1-betanet.com/api
 
-Graphql Test Cases: https://mubu.com/doc/anmCxFrM8w
+### feature:
+- appended in PR
+
+### Graphql Test Cases
+- https://mubu.com/doc/anmCxFrM8w
 
 
-参考资料:
+Ref:
 - godwoken: https://github.com/nervosnetwork/godwoken
 - godwoken-web3: https://github.com/nervosnetwork/godwoken-web3
 - godwoken-info: https://github.com/nervosnetwork/godwoken-info
