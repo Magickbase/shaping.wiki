@@ -1,7 +1,3 @@
-### v0 UI
-- Mainnet: https://v0.gwscan.com
-- Testnet: deprecated
-
 ### v0 API
 - Mainnet: https://api.gwscan.com/api
 
@@ -13,12 +9,15 @@
 - Mainnet: https://api.v1.gwscan.com/api
 - Testnet: https://api.v1-betanet.com/api
 
+### v0 UI
+- Mainnet: https://v0.gwscan.com
+- Testnet: deprecated
+
 ### feature:
 - appended in PR
 
 ### Graphql Test Cases
 - https://mubu.com/doc/anmCxFrM8w
-
 
 Ref:
 - godwoken: https://github.com/nervosnetwork/godwoken
