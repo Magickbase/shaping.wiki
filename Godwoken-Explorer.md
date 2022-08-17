@@ -1,14 +1,13 @@
 ### v0 UI
-- Mainnet: https://gwscan.com, https://v0.gwscan.com
-- Testnet: https://aggron.gwscan.com
+- Mainnet: https://v0.gwscan.com
+- Testnet: deprecated
 
 ### v0 API
 - Mainnet: https://api.gwscan.com/api
-- Testnet: https://api.aggron.gwscan.com/api
 
 ### v1 UI
-- Mainnet: https://v1.gwscan.com
-- Testnet: https://v1.testnet.gwscan.com, https://v1.betanet.gwscan.com
+- Mainnet: https://gwscan.com, https://v1.gwscan.com
+- Testnet: https://testnet.gwscan.com, https://v1.testnet.gwscan.com, https://v1.betanet.gwscan.com
 
 ### v1 API
 - Mainnet: https://api.v1.gwscan.com/api
