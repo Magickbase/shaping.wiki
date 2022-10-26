@@ -1,5 +1,5 @@
 ### v0 API
-- Mainnet: https://api.gwscan.com/api
+- Mainnet: https://v0.api.gwscan.com/api
 
 ### v1 UI
 - Mainnet: https://gwscan.com, https://v1.gwscan.com
@@ -7,7 +7,7 @@
 
 ### v1 API
 - Mainnet: https://api.v1.gwscan.com/api
-- Testnet: https://api.v1-betanet.com/api
+- Testnet: https://api.v1.betanet.com/api
 
 ### v0 UI
 - Mainnet: https://v0.gwscan.com
